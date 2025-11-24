@@ -1,0 +1,8 @@
+Sistema_de_Gestion Desarrollo_de_un_sistema_para_la_gestion_interna 2023-01-15 2023-09-30 150000.00 23456789B 87652143J
+Pagina_Web_Corporativa Creacion_de_la_pagina_web_de_la_empresa 2023-03-01 2023-07-15 50000.00 23456789B 56478381P
+Aplicacion_Movil Desarrollo_de_una_app_para_android_e_ios 2023-02-10 2023-12-20 200000.00 34567890C 87652143J
+Proyecto_aleatorio_1 Proyecto_para_probar_el_presupuesto 2022-05-12 2024-10-30 111111.1 34567890C 87652143J
+Rediseño_de_Imagen Actualizacion_del_logotipo_y_material_corporativo 2023-04-05 2023-06-25 30000.00 45678901D 56478381P
+Proyecto_aleatorio_2 Proyecto_para_probar_el_presupuesto 2024-05-12 2026-10-30 222222 45678901D 87652143J
+Integracion_de_Software Implementacion_de_un_sistema_de_inventario 2023-05-12 2023-10-30 120000.00 56789012E 56478381P
+Proyecto_aleatorio_3 Proyecto_para_probar_el_presupuesto 2020-05-12 2028-10-30 33333.3 56789012E 56478381P
